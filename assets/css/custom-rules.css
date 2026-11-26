@@ -1,0 +1,621 @@
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    /*font-family: "Lato", sans-serif;*/
+    font-family: 'Montserrat', sans-serif;
+}
+
+body,
+html {
+    height: 100%;
+    color: #515151;
+    /*color: #777;*/
+    line-height: 1.8;
+}
+
+#myNavbar a {
+    color: white;
+}
+
+/* Create a Parallax Effect */
+.bgimg-1 {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bgimg-3,
+.bgimg-4 {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bgimg-4 .col {
+    display: flex;
+    justify-content: center;
+    /* padding-top: 4rem; */
+}
+
+.bgimg-4 .col:last-child {
+    padding-top: 0;
+    /* padding-bottom: 1.5rem; */
+}
+
+#galletti-360 {
+    max-width: 90%;
+}
+
+/* First image (Logo. Full height) */
+.bgimg-1 {
+    background-image: url('../img/miscellaneous/mondo_orizzontale.jpg');
+    min-height: 100%;
+}
+
+/* Second image (Portfolio) */
+.bgimg-2 {
+    background-image: url("../img/miscellaneous/ruota\ 360\ Galletti\ Group-v_DEF.png");
+    min-height: 100%;
+}
+
+/* Third image (Contact) */
+.bgimg-3 {
+    background-image: url("../img/miscellaneous/dna_image.jpg");
+    min-height: 100%;
+}
+
+/* fourth image (Brands) */
+.bgimg-4 {
+    background-image: url("../img/miscellaneous/network_abstract.jpg");
+    min-height: 100%;
+}
+
+/* background title brands */
+.bg-title-brands {
+    background-color: #071C34;
+}
+
+#title-brands {
+    margin-top: 5rem;
+    text-shadow: 10px 10px 10px black;
+    width: 40%;
+    background-color: #071C34;
+}
+
+.w3-titles {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#bannerLogo {
+    max-width: 40%;
+    max-height: 40%;
+}
+
+.w3-wide {
+    letter-spacing: 10px;
+}
+
+.w3-hover-opacity {
+    cursor: pointer;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+body::-webkit-scrollbar {
+    display: none;
+}
+
+/* .padding-top-micro {
+    padding-top: 5%;
+} */
+
+.padding-top-min {
+    padding-top: 10%;
+}
+
+.padding-top {
+    padding-top: 15%;
+}
+
+.padding-top-max {
+    padding-top: 30%;
+}
+
+.padding-top-jumbo {
+    padding-top: 43%;
+}
+
+.padding-bottom-min {
+    padding-bottom: 10%;
+}
+
+.padding-bottom-max {
+    padding-bottom: 30%;
+}
+
+.padding-right-min {
+    padding-right: 10%;
+}
+
+.padding-right {
+    padding-right: 20%;
+}
+
+.padding-left-min {
+    padding-left: 10%;
+}
+
+.padding-left {
+    padding-left: 20%;
+}
+
+.margin-left {
+    margin-left: 20%;
+}
+
+.margin-right {
+    margin-right: 20%;
+}
+
+.margin-bottom-min {
+    margin-bottom: 5%;
+}
+
+.margin-bottom {
+    margin-bottom: 20%;
+}
+
+.margin-bottom-max {
+    margin-bottom: 30%;
+}
+
+.zero-margin {
+    margin: 0;
+}
+
+/*.h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}*/
+
+.logos {
+    max-width: 70%;
+    /*transform: rotateY(270deg);*/
+    display: none;
+}
+
+.logos:hover {
+    transform: scale(1.15);
+    transition: 0.3s;
+}
+
+.rotate {
+    transform: rotateY(360deg);
+    transition: 2s;
+}
+
+.aboutP {
+    font-size: large;
+    margin: 2rem !important;
+}
+
+h2,
+h3 {
+    font-size: xx-large;
+}
+
+h4 {
+    font-size: x-large;
+}
+
+/* #bannerCatchPhrase {
+    font-size: large;
+} */
+
+input select {
+    text-align: start;
+}
+
+.selected-disabled {
+    color: #626262;
+}
+
+.panel-background {
+    background: rgba(255, 255, 255, 0.65);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(7.1px);
+}
+
+.privacy-check {
+    color: #515151;
+}
+
+#nome,
+#cognome,
+#settore,
+#cell,
+#societa,
+#citta,
+#provincia,
+#nazione,
+#e-mail {
+    height: 40px;
+}
+
+.sendFormButton {
+    background-color: #00203d;
+    color: white;
+}
+
+#sendingConfirmation {
+    display: none;
+    border: 3px solid lightgreen;
+    color: lightgreen;
+    font-size: large;
+}
+
+#sendingError {
+    display: none;
+    border: 3px solid lightcoral;
+    color: lightcoral;
+    font-size: large;
+}
+
+#contact, #industry, #about {
+    padding: 220px 32px;
+}
+
+/* Styling divider shapes (Blue) */
+.custom-shape-divider-bottom-1653465971 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-bottom-1653465971:last-child {
+    margin-bottom: 2rem;
+}
+
+.custom-shape-divider-bottom-1653465971 svg {
+    position: relative;
+    display: block;
+    width: calc(197% + 1.3px);
+    height: 297px;
+}
+
+.custom-shape-divider-bottom-1653465971 .shape-fill {
+    fill: #071c34;
+    /* Blu Galletti Group */
+    /*fill: #021533; /* Custom */
+    /*fill: #155a9b; /* Blu Galletti */
+}
+
+.custom-shape-divider-top-1653466004 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-top-1653466004 svg {
+    position: relative;
+    display: block;
+    width: calc(197% + 1.3px);
+    height: 297px;
+}
+
+.custom-shape-divider-top-1653466004 .shape-fill {
+    fill: #071c34;
+    /* Blu Galletti Group */
+    /*fill: #021533; /* Custom */
+    /*fill: #155a9b; /* Blu Galletti */
+}
+
+
+/* Styling divider shape banner (Black) */
+.custom-shape-divider-top-12345 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-top-12345 svg {
+    position: relative;
+    display: block;
+    width: calc(197% + 1.3px);
+    height: 297px;
+}
+
+.custom-shape-divider-top-12345 .shape-fill {
+    fill: #020202;
+}
+
+/* Footer */
+
+    .container-footer {
+        padding: 1rem 3rem;
+    }
+    
+    .contact-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .contact-footer .col-first a {
+        margin-left: 3rem;
+    }
+
+    #youtube-icon, #linkedin-icon, .fa-envelope {
+        fill: #071C34 !important
+    }
+
+    .contact-footer a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .contact-footer a:hover {
+        text-decoration: underline;
+    }
+
+
+/* media screen FOOTER */
+
+    @media screen and (max-width: 576px) {
+        .container-footer {
+            padding: 1rem !important
+        }
+    
+        .contact-footer .col a {
+            font-size: 0.8rem !important;
+        }
+    
+        .end-footer p  {
+            font-size: 0.6rem !important;
+        }
+    
+        .col-first a {
+            margin: 0.5rem !important;
+        }   
+    }
+
+    @media screen and (min-width: 576px) and (max-width: 992px) {
+        .container-footer {
+            padding: 1rem !important
+        }
+    
+        .contact-footer .col a {
+            font-size: 0.9rem !important;
+        }
+    
+        .end-footer p  {
+            font-size: 0.7rem !important;
+        }
+    
+        .col-first a {
+            margin: 0.5rem !important;
+        }    
+    }
+
+    @media screen and (min-width: 992px) and (max-width: 1200px) {
+        .container-footer {
+            padding: 1rem !important
+        }
+    
+        .contact-footer .col a {
+            font-size: 0.9rem !important;
+        }
+    
+        .end-footer p  {
+            font-size: 0.8rem !important;
+        }
+    
+        .col-first a {
+            margin: 0.5rem !important;
+        }    
+    }
+
+    @media screen and (min-width: 1201px) and (max-width: 1400px) {
+        .container-footer {
+            padding: 1rem !important
+        }
+    
+        .contact-footer .col a {
+            font-size: 1rem !important;
+        }
+    
+        .end-footer p  {
+            font-size: 0.9rem !important;
+        }
+    
+        .col-first a {
+            margin: 0.5rem !important;
+        }    
+    }
+
+    @media screen and (min-width: 1400px) {
+        .container-footer {
+            padding: 1rem !important
+        }
+    
+        .contact-footer .col a {
+            font-size: 1.1rem !important;
+        }
+    
+        .end-footer p  {
+            font-size: 1rem !important;
+        }
+    
+        .col-first a {
+            margin: 0.5rem !important;
+        }    
+
+        .contact-footer svg {
+            width: 25px !important;
+        }
+    }
+
+/*  media queries for BGIMG + ABOUTP + H3 */
+
+    /* Disabilito parallasse per schermi molto piccoli (smartphones, alcuni tablet) */
+    /* @media screen and (max-device-width: 992px) {
+
+        .bgimg-1,
+        .bgimg-2,
+        .bgimg-3,
+        .bgimg-4 {
+            background-attachment: scroll;
+            min-height: 400px !important;
+        }
+
+        .aboutP {
+            font-size: medium;
+            margin: 1rem !important;
+        }
+    } */
+
+    /* @media screen and (max-device-width: 1200px) {
+
+        .bgimg-1,
+        .bgimg-2,
+        .bgimg-3,
+        .bgimg-4 {
+            background-attachment: scroll;
+            min-height: 400px;
+        }
+
+        .aboutP {
+            font-size: medium;
+            margin: 1rem !important;
+            padding: 1rem 2rem !important;
+        }
+
+        h3 {
+            font-size: large;
+        }
+    } */
+
+    /* @media (min-width: 1201px) and (max-width: 1400px) {
+        .bgimg-1,
+        .bgimg-2,
+        .bgimg-3,
+        .bgimg-4 {
+            background-attachment: scroll;
+            min-height: 600px;
+        }
+
+        .aboutP {
+            font-size: large;
+            margin: 1.5rem !important;
+            padding: 2rem 3rem !important;
+        }
+    } */
+
+    /* Regole per misure di schermo intermedie o con risoluzione Full-HD e rapporto d'aspetto 100% */
+    /* @media screen and (min-device-width: 1400px) {
+        .padding-top {
+            padding-top: 15%;
+        }
+
+        #bannerCatchPhrase {
+            font-size: large;
+        }
+
+        .bgimg-1,
+        .bgimg-2,
+        .bgimg-3,
+        .bgimg-4 {
+            background-attachment: scroll;
+            min-height: 600px !important;
+        }
+
+        .aboutP {
+            font-size: large;
+            margin: 1rem !important;
+            padding: 3rem 4rem !important;
+        }
+
+        h3 {
+            font-size: large;
+        }
+
+        #dnaCard1, 
+        #dnaCard2,
+        #gallettiCard,
+        #cetraCard,
+        #htCoolingCard, 
+        #ghServiceCard {
+            padding: 0rem 0 !important;
+        }
+    } */
+
+    /* Regole per misure di schermo intermedie o con risoluzione Full-HD e rapporto d'aspetto 150% */
+    /* @media screen and (min-device-width: 1801px) and (max-device-width: 2200px) {
+        #bannerCatchPhrase {
+            font-size: x-large;
+        }
+
+        .aboutP {
+            font-size: x-large;
+        }
+
+        .bgimg-1,
+        .bgimg-2,
+        .bgimg-3,
+        .bgimg-4 {
+            background-attachment: scroll;
+            min-height: 700px !important;
+        }
+
+        h3 {
+            font-size: large;
+        }
+    } */
+
+    /* Regole per schermi molto grandi */
+    /* @media screen and (min-device-width: 2201px) {
+        h2 {
+            font-size: xx-large;
+        }
+
+        #bannerCatchPhrase {
+            font-size: xx-large;
+        }
+
+        .counterP {
+            font-size: xx-large;
+        }
+
+        .counter {
+            font-size: xxx-large;
+        }
+
+        .padding-top {
+            padding-top: 45%;
+        }
+        h3 {
+            font-size: xx-large;
+        }
+
+        #sendingConfirmation {
+            font-size: x-large;
+        } 
+    } */

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="assets/img/miscellaneous/favicon_Ggroup.png" type="image/png">
+    <title>Galletti Group Landing</title>
+  </head>
+  <body>
+
+    <!-- Redirection based on browser language (percorsi relativi: funziona sia su github.io sia su gallettigroup.com) -->
+    <script>
+      const lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+
+      if (lang.startsWith('it')) {
+        window.location.replace('routes/gallettigroup_it.html');
+      } else {
+        window.location.replace('routes/gallettigroup_en.html');
+      }
+    </script>
+
+    <noscript>
+      <a href="routes/gallettigroup_it.html">Italiano</a> | <a href="routes/gallettigroup_en.html">English</a>
+    </noscript>
+
+  </body>
+</html>

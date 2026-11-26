@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html>
+
+<!-- © Galletti S.p.A. - May 2022 -->
+
+<head>
+  <title>Galletti Group Landing</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Link to icon image -->
+  <link type="text/css" rel="icon" href="../assets/img/miscellaneous/favicon_Ggroup.png" type="image/x-icon">
+
+  <!-- CSS Stylesheets -->
+  <link type="text/css" rel="stylesheet" href="../assets/css/w3.css">
+  <link type="text/css" rel="stylesheet" href="../assets/css/custom-rules.css">
+  <link type="text/css" rel="stylesheet" href="../assets/css/font.css">
+  <link type="text/css" rel="stylesheet" href="../assets/css/media-tags.css">
+  <link type="text/css" rel="stylesheet" href="../assets/css/animazioni.css">
+  <link type="text/css" rel="stylesheet" href="../assets/css/check.css">
+
+  <!-- FontAwsome Stylesheets -->
+  <link rel="stylesheet" href="../assets/fontawesome-free-5.15.4-web/css/fontawesome.min.css">
+  <link rel="stylesheet" href="../assets/fontawesome-free-5.15.4-web/css/solid.min.css">
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="w3-top" style="z-index: 5;">
+    <div class="w3-bar w3-hide-small" id="myNavbar">
+      <div class="nav-links">
+        <a class="w3-bar-item w3-button w3-hover-black w3-hide-large w3-right" href="javascript:void(0);"
+        onclick="toggleFunction('default')" title="Toggle Navigation Menu">
+        <i class="fa fa-bars"></i></a>
+        <a onclick="toggleFunction('home')" class="w3-bar-item w3-button"><i class="fas fa-home"></i> 
+          HOME</a>
+        <span class="w3-hide-medium">
+          <a onclick="toggleFunction('about')" class="w3-bar-item w3-button w3-hide-small"><i class="fas fa-user"></i>
+            CHI SIAMO</a>
+          <a onclick="toggleFunction('dna')" class="w3-bar-item w3-button w3-hide-small"><i class="fas fa-dna"></i>
+            VISION & MISSION</a>
+          <a onclick="toggleFunction('industry')" class="w3-bar-item w3-button w3-hide-small">
+            <i class="fas fa-lightbulb"></i>
+            I PROCESSI STRATEGICI</a>
+          <a onclick="toggleFunction('brands')" class="w3-bar-item w3-button w3-hide-small"><i
+            class="fas fa-tag"></i>
+            I NOSTRI MARCHI</a>
+        </span>
+        
+      </div>
+      <div class="language-picker js-language-picker">
+        <a href="gallettigroup_it.html" id="language-it" data-lang="it">
+            <svg width="30" height="30" viewBox="0 0 512 512" style="color:currentColor" xmlns="http://www.w3.org/2000/svg" class="h-full w-full"><rect width="512" height="512" x="0" y="0" rx="30" fill="transparent" stroke="transparent" stroke-width="0" stroke-opacity="100%" paint-order="stroke"></rect><svg width="256px" height="256px" viewBox="0 0 640 480" fill="currentColor" x="128" y="128" role="img" style="display:inline-block;vertical-align:middle" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><g fill-rule="evenodd" stroke-width="1pt"><path fill="#fff" d="M0 0h640v480H0z"/><path fill="#009246" d="M0 0h213.3v480H0z"/><path fill="#ce2b37" d="M426.7 0H640v480H426.7z"/></g></g></svg></svg>
+            IT <span class="separator" style="margin-left: 1rem;"> |</span></a>
+        <a href="gallettigroup_en.html" id="language-en" data-lang="en">
+            <svg width="30" height="30" viewBox="0 0 512 512" style="color:currentColor" xmlns="http://www.w3.org/2000/svg" class="h-full w-full"><rect width="512" height="512" x="0" y="0" rx="30" fill="transparent" stroke="transparent" stroke-width="0" stroke-opacity="100%" paint-order="stroke"></rect><svg width="256px" height="256px" viewBox="0 0 640 480" fill="currentColor" x="128" y="128" role="img" style="display:inline-block;vertical-align:middle" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path fill="#012169" d="M0 0h640v480H0z"/><path fill="#FFF" d="m75 0l244 181L562 0h78v62L400 241l240 178v61h-80L320 301L81 480H0v-60l239-178L0 64V0h75z"/><path fill="#C8102E" d="m424 281l216 159v40L369 281h55zm-184 20l6 35L54 480H0l240-179zM640 0v3L391 191l2-44L590 0h50zM0 0l239 176h-60L0 42V0z"/><path fill="#FFF" d="M241 0v480h160V0H241zM0 160v160h640V160H0z"/><path fill="#C8102E" d="M0 193v96h640v-96H0zM273 0v480h96V0h-96z"/></g></svg></svg>
+            EN</a>
+      </div>                  
+    </div>
+
+    <!-- Navbar su schermi piccoli -->
+    <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-animate-right"
+      style="z-index: 5;">
+      <a class="w3-bar-item w3-button" onclick="toggleFunction('about')">CHI SIAMO</a>
+      <a class="w3-bar-item w3-button" onclick="toggleFunction('dna2')">VISION & MISSION</a>
+      <a class="w3-bar-item w3-button" onclick="toggleFunction('industry')">I PROCESSI STRATEGICI</a>
+      <a class="w3-bar-item w3-button" onclick="toggleFunction('brands')">I NOSTRI MARCHI</a>
+    </div>
+  </div>
+
+  <!-- Parallax Image Banner (Banner Section) -->
+  <div class="bgimg-1" id="home">
+    <div class="fade-in-long">
+      <div class="w3-row w3-half w3-right w3-text-white">
+        <div class="w3-row w3-margin padding-top-min w3-center">
+          <img id="bannerLogo" src="../assets/img/miscellaneous/Logo-GALLETTI-GROUP-white-png.png"
+            alt="Galletti Group Logo">
+        </div>
+        <div class="w3-row w3-margin padding-top-min">
+          <h2 class="zero-margin w3-bolder">DESIGNING THE FUTURE</h2>
+          <hr>
+          <p id="bannerCatchPhrase">
+            Siamo nati con la chiara volontà di dare vita a qualcosa di assolutamente nuovo ed unico.
+            Oggi continuiamo a lavorare guardando lontano per costruire insieme soluzioni innovative fortemente
+            orientate alla sostenibilità energetica/ambientale.
+          </p>
+        </div>
+      </div>
+      <div class="w3-row padding-top-jumbo">
+        <div class="w3-section w3-center w3-partner">
+          <div id="gallettiLogo" class="w3-el padding-top-micro">
+            <a href="https://www.galletti.com/" target="_blank">
+              <img class="logos" src="../assets/img/loghi-bianchi-gruppo/1_Galletti_1191x400px.png" alt="">
+            </a>
+          </div>
+          <div id="cetraLogo" class="w3-el padding-top-micro">
+            <a href="https://cetra.it/" target="_blank">
+              <img class="logos" src="../assets/img/loghi-bianchi-gruppo/3_Cetra_1191x400px.png" alt="">
+            </a>
+          </div>
+          <div id="htCoolingLogo" class="w3-el padding-top-micro">
+            <a href="https://www.ht-cooling.com/" target="_blank">
+              <img class="logos" src="../assets/img/loghi-bianchi-gruppo/9_Logo HT Cooling_BIANCOsfuma.png" alt="">
+            </a>
+          </div>
+          <div id="ghserviceLogo" class="w3-el padding-top-micro">
+            <a href="" target="_blank">
+              <img class="logos" src="../assets/img/loghi-bianchi-gruppo/7_GH_1191x400px.png" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner Black Shape Divider (Banner Section End) -->
+  <div class="w3-row w3-padding-64" style="position: relative; z-index: 1;">
+    <div class="custom-shape-divider-top-12345">
+      <svg data-name="Layer 1" xmlns="" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Container (Sezione Chi Siamo) -->
+  <div class="w3-content w3-container" id="about">
+    <h3 class="w3-center">CHI SIAMO</h3>
+    <br>
+    <p class="aboutP" style="padding-bottom: 64px;">
+      Il <span class="w3-bold">Gruppo affonda le proprie radici nel 1906</span> anno della <span class="w3-bold">nascita
+        della Galletti Spa</span>, azienda storica del mercato
+        della climatizzazione. Il Gruppo <span class="w3-bold">nasce dall'intuizione di un ristretto pool di manager di
+        successo del settore della climatizzazione</span> 
+        che a partire dal 1995, attraverso la creazione da zero di nuove aziende ed attraverso l'acquisizione di altre, 
+        hanno dato forma ad una realtà unica nel suo genere, una delle pochissime ancora in proprietà interamente italiana e 
+        che vanta al proprio interno processi strategici.
+    </p>
+  </div>
+
+  <!-- Shape Divider (Section End) -->
+  <div class="w3-row w3-padding-64" style="position: relative; z-index: 1;">
+    <div class="custom-shape-divider-bottom-1653465971">
+      <svg data-name="Layer 1" xmlns="" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+    <div class="custom-shape-divider-top-1653466004">
+      <svg data-name="Layer 1" xmlns="" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Container (Sezione DNA) -->
+  <div class="bgimg-3 w3-display-container w3-hide-small" id="dna">
+    <div class="container-dnaCards">
+      <div id="dnaCard2"
+      class="w3-display-bottomright w3-container w3-content w3-center w3-col s12 m5 l5 w3-round-large w3-margin panel-background"
+      style="z-index: 2;">
+      <p class="aboutP">
+        <span class="w3-bold">LA NOSTRA MISSION</span>
+        <br>
+        <br>
+        Progettare e produrre, all’interno dei nostri stabilimenti, prodotti dagli <span class="w3-bold">elevati
+          standard
+          qualitativi</span> e di <span class="w3-bold">affidabilità</span> integrandoli
+        con <span class="w3-bold">servizi di prevendita e postvendita</span> ad elevato valore aggiunto. <span
+          class="w3-bold">Serietà</span> e <span class="w3-bold">passione</span> contraddistinguono da sempre il nostro
+        lavoro quotidiano.
+        <br>
+      </p>
+      </div>
+      <div id="dnaCard1"
+        class="w3-display-topleft w3-container w3-content w3-center w3-col s12 m5 l5 w3-round-large w3-margin panel-background"
+        style="z-index: 2;">
+        <p class="aboutP">
+          <span class="w3-bold">LA NOSTRA VISION</span>
+          <br>
+          <br>
+          Diventare il partner di riferimento, nei diversi settori dell’HVACR, per la proposta di un <span
+            class="w3-bold">pacchetto integrato</span> concepito sulle
+          <span class="w3-bold">specifiche esigenze del cliente</span> e volto a <span class="w3-bold">massimizzare
+            l’efficienza energetica dell’impianto</span>.
+        </p>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- Container sezione DNA su schermi piccoli -->
+  <div class="bgimg-3 w3-display-container w3-hide-medium w3-hide-large" id="dna2">
+    <div id="dnaCard1" class="w3-display-middle w3-container w3-content w3-center w3-round-large panel-background"
+      style="z-index: 2; width: 90%; padding: 1rem;">
+      <p class="aboutP">
+        <span class="w3-bold">LA NOSTRA MISSION</span>
+        <br>
+        Progettare e produrre, all’interno dei nostri stabilimenti, prodotti dagli <span class="w3-bold">elevati
+          standard
+          qualitativi</span> e di <span class="w3-bold">affidabilità</span> integrandoli
+        con <span class="w3-bold">servizi di prevendita e postvendita</span> ad elevato valore aggiunto. <span
+          class="w3-bold">Serietà</span> e <span class="w3-bold">passione</span> contraddistinguono da sempre il nostro
+        lavoro quotidiano.
+        <br>
+        <br>
+        <br>
+        <span class="w3-bold">LA NOSTRA VISION</span>
+        <br>
+        Diventare il partner di riferimento, nei diversi settori dell’HVACR, per la proposta di un <span
+          class="w3-bold">pacchetto integrato</span> concepito sulle
+        <span class="w3-bold">specifiche esigenze del cliente</span> e volto a <span class="w3-bold">massimizzare
+          l’efficienza energetica dell’impianto</span>.
+      </p>
+    </div>
+  </div>
+
+  <!-- Shape Divider (Section End) -->
+  <div class="w3-row w3-padding-64" style="position: relative; z-index: 1;">
+    <div class="custom-shape-divider-bottom-1653465971">
+      <svg data-name="Layer 1" xmlns="" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+    <div class="custom-shape-divider-top-1653466004">
+      <svg data-name="Layer 1" xmlns="" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Container (Sezione Cosa Facciamo => Title + Catchphrase + 360) -->
+  <div class="w3-row w3-section w3-panel" id="industry">
+    <div class="w3-content w3-container w3-center">
+      <h3>I PROCESSI STRATEGICI</h3>
+    </div>
+    <div class="w3-content w3-container w3-center">
+      <p class="aboutP">
+        La grande forza di Galletti Group in tutti questi anni è stata quella di continuare a mantenere al proprio
+        interno
+        i processi strategici che sono
+        i pilastri di ogni nuova soluzione: <span class="w3-bold">Ricerca e Sviluppo</span>, <span
+          class="w3-bold">Progettazione</span> e <span class="w3-bold">Produzione</span>.
+        L’approccio dello sviluppare, progettare e produrre in casa i semilavorati, i componenti e i prodotti finiti,
+        rafforza la capacità del Gruppo di essere flessibile verso le richieste dei propri interlocutori e garantisce
+        alle
+        aziende un
+        importante vantaggio competitivo rispetto agli altri players presenti sul mercato.
+      </p>
+    </div>
+  </div>
+
+  <!-- Shape Divider (Section End) -->
+  <div class="w3-row w3-padding-64" style="position: relative; z-index: 1;">
+    <div class="custom-shape-divider-bottom-1653465971">
+      <svg data-name="Layer 1" xmlns="" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+    <div class="custom-shape-divider-top-1653466004">
+      <svg data-name="Layer 1" xmlns="" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path
+          d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"
+          class="shape-fill"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Container (Sezione BRAND) -->
+  <div class="bg-title-brands" id="brands">
+    <div class="w3-content w3-container w3-center w3-titles">
+      <h3 id="title-brands" style="color: white; ">I NOSTRI MARCHI</h3>
+    </div>
+  </div>
+  <div class="bgimg-4 w3-display-container w3-hide-small w3-container-brands">
+      <div class="col-container-brands">
+        <div class="col">
+          <div id="gallettiCard"
+            class="w3-container w3-content w3-center w3-col s12 m5 l5 w3-round-large w3-margin panel-background"
+            style="z-index: 2;">
+            <p class="aboutP">
+              <span class="w3-bold">GALLETTI</span>
+              <br>
+              <br>
+                Azienda di riferimento del settore della climatizzazione comfort, 
+                <span class="w3-bold">leader nella produzione di terminali idronici, chiller e  pompe di calore.</span>
+              <br>
+            </p>
+          </div>
+          <div id="cetraCard"
+            class="w3-container w3-content w3-center w3-col s12 m5 l5 w3-round-large w3-margin panel-background"
+            style="z-index: 2;">
+            <p class="aboutP">
+              <span class="w3-bold">CETRA</span>
+              <br>
+              <br>
+                Marchio storico del mercato, Cetra è oggi l’azienda del Gruppo Galletti 
+                che <span class="w3-bold">presidia il mercato del trattamento dell’aria</span> per il settore residenziale e il terziario.
+            </p>
+          </div>
+        </div>
+        <div class="col">
+          <div id="htCoolingCard"
+            class="w3-container w3-content w3-center w3-col s12 m5 l5 w3-round-large w3-margin panel-background"
+            style="z-index: 2;">
+            <p class="aboutP">
+              <span class="w3-bold">HT COOLING</span>
+              <br>
+              <br>
+                Azienda focalizzata nel <span class="w3-bold">raffreddamento di processo</span> che grazie a competenze 
+                più che trentennali <span class="w3-bold">offre soluzioni su misura</span> tagliate sulle 
+                specifiche esigenze dei propri clienti.
+              <br>
+            </p>
+          </div>
+          <div id="ghserviceCard"
+            class="w3-container w3-content w3-center w3-col s12 m5 l5 w3-round-large w3-margin panel-background"
+            style="z-index: 2;">
+            <p class="aboutP">
+              <span class="w3-bold">GH SERVICE</span>
+              <br>
+              <br>
+                Offre servizi di <span class="w3-bold">manutenzione, assistenza e supporto postvendita</span> 
+                per i prodotti di tutte le realtà del Gruppo Galletti.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+  </div>
+
+  <!-- Container sezione BRAND su schermi piccoli -->
+  <div class="bgimg-4 w3-display-container w3-hide-medium w3-hide-large" id="brands2">
+    <div 
+      class="w3-container w3-content w3-center w3-col s12 m5 l5 w3-round-large w3-margin panel-background"
+      style="z-index: 2;">
+        <p class="aboutP">
+          <span class="w3-bold">GALLETTI</span>
+          <br>
+            Azienda di riferimento del settore della climatizzazione comfort, 
+            <span class="w3-bold">leader nella produzione di terminali idronici, chiller e  pompe di calore.</span>
+          <br>
+          <br>
+          <br>
+          <span class="w3-bold">CETRA</span>
+          <br>
+            Marchio storico del mercato, Cetra è oggi l’azienda del Gruppo Galletti 
+            che <span class="w3-bold">presidia il mercato del trattamento dell’aria</span> per il settore residenziale e il terziario.
+          <br>
+          <br>
+          <br>
+          <span class="w3-bold">HT COOLING</span>
+          <br>
+            Azienda focalizzata nel <span class="w3-bold">raffreddamento di processo</span> che grazie a competenze 
+            più che trentennali<span class="w3-bold">offre soluzioni su misura</span> tagliate sulle 
+            specifiche esigenze dei propri clienti.
+          <br>
+          <br>
+          <br>
+          <span class="w3-bold">GH SERVICE</span>
+          <br>
+            Offre servizi di <span class="w3-bold">manutenzione, assistenza e supporto postvendita</span> 
+            per i prodotti di tutte le realtà del Gruppo Galletti.
+        </p>
+    </div>
+  </div>  
+
+  <!-- Footer -->
+  <footer class="w3-hide-small">
+    <div class="container-footer">
+        <div class="row contact-footer d-flex align-items-center justify-content-around my-4">
+            <div class="col col-first d-flex align-items-center justify-content-end">
+                <a href="https://www.youtube.com/channel/UCZUm5aNxiokSUFvPO1cYfDQ">
+                    <svg style="width: 22px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path id="youtube-icon" d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/company/galletti-spa">
+                    <svg style="width: 22px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path id="linkedin-icon" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
+                </a>
+            </div>
+            <div class="col d-flex align-items-center justify-content-center">
+                <a href="tel:+390518908111"> 
+                <i class="fas fa-phone-alt"></i>
+                Tel: +39 051 8908111
+                </a> 
+            </div>
+            <div class="col d-flex flex-column">
+                <a href="mailto:info@galletti.it"> 
+                    <i class="fas fa-envelope"></i>
+                    info@galletti.it
+                </a>
+            </div>
+        </div>
+
+        <hr />
+
+        <div class="end-footer d-flex align-items-center justify-content-between">
+             <p>Galletti S.p.A. - &#169; Copyright 2024 - Tutti i diritti riservati - R.E.A. BO-0275508 - Cod.Fis. 03230760377 - P.IVA 00605791201 - Cap. Soc. 3.068.000 i.v. </p>
+            <img src="../assets/img/miscellaneous/favicon_Ggroup.png" alt="logo Galletti Group" style="width: 50px;">
+        </div>
+    </div>
+  </footer>
+
+   <!-- Footer - dispositivi piccoli -->
+   <footer>
+    <div class="container-footer w3-hide-medium w3-hide-large">
+        <div class="row contact-footer d-flex align-items-center justify-content-around">
+            <div class="col col-first d-flex align-items-center justify-content-start">
+                <a href="https://www.youtube.com/channel/UCZUm5aNxiokSUFvPO1cYfDQ">
+                    <svg style="width: 18px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path id="youtube-icon" d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/company/galletti-spa">
+                    <svg style="width: 18px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path id="linkedin-icon" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
+                </a>
+            </div>
+            <div class="col d-flex flex-column">
+                <a href="tel:+390518908111" class="mb-2"> 
+                    <i class="fas fa-phone-alt"></i>
+                    Tel: +39 051 8908111
+                    </a> 
+                <a href="mailto:info@galletti.it"> 
+                    <i class="fas fa-envelope"></i>
+                    info@galletti.it
+                </a>
+            </div>
+        </div>
+
+        <hr />
+
+        <div class="end-footer d-flex align-items-center justify-content-between">
+             <p class="me-3">Galletti S.p.A. - &#169; Copyright 2024 - Tutti i diritti riservati - R.E.A. BO-0275508 - Cod.Fis. 03230760377 - P.IVA 00605791201 - Cap. Soc. 3.068.000 i.v. </p>
+            <img src="../assets/img/miscellaneous/favicon_Ggroup.png" alt="logo Galletti Group" style="width: 50px;">
+        </div>
+    </div>
+  </footer>
+
+</body>
+
+<script src="../assets/js/basic_page_functionalities.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</html>

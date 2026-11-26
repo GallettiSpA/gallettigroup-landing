@@ -1,0 +1,151 @@
+/* Disabilito parallasse per schermi molto piccoli (smartphones, alcuni tablet) */
+
+@media only screen and (max-device-width: 992px) {
+
+    .bgimg-1,
+    .bgimg-2,
+    .bgimg-3,
+    .bgimg-4 {
+        background-attachment: scroll;
+        min-height: 400px;
+    }
+
+    .aboutP p {
+        font-size: medium;
+    }
+}
+
+@media only screen and (max-device-width: 1200px) {
+
+    .bgimg-1,
+    .bgimg-2,
+    .bgimg-3,
+    .bgimg-4 {
+        background-attachment: scroll;
+        min-height: 400px;
+    }
+
+    .aboutP {
+        font-size: medium;
+        margin: 1rem !important;
+    }
+
+    h3 {
+        font-size: large;
+    }
+}
+
+@media (min-width: 1201px) and (max-width: 1500px) {
+    .bgimg-1,
+    .bgimg-2,
+    .bgimg-3,
+    .bgimg-4 {
+        background-attachment: scroll;
+        min-height: 600px;
+    }
+
+    .aboutP {
+        font-size: large;
+        margin: 1.5rem !important;
+        padding: 1.5rem 1rem !important;
+    }
+}
+
+/* Regole per misure di schermo intermedie o con risoluzione Full-HD e rapporto d'aspetto 100% */
+@media only screen and (min-device-width: 1500px) and (max-device-width: 1800px) {
+    .padding-top {
+        padding-top: 15%;
+    }
+
+    #bannerCatchPhrase {
+        font-size: medium;
+    }
+
+    .bgimg-1,
+    .bgimg-2,
+    .bgimg-3,
+    .bgimg-4 {
+        background-attachment: scroll;
+        min-height: 650px;
+    }
+
+    .aboutP {
+        font-size: large;
+        margin: 1rem !important;
+        padding: 1.5rem 1rem !important;
+    }
+
+    h3 {
+        font-size: large;
+    }
+}
+
+/* Regole per misure di schermo intermedie o con risoluzione Full-HD e rapporto d'aspetto 150% */
+@media only screen and (min-device-width: 1800px) and (max-device-width: 2200px) {
+    #bannerCatchPhrase {
+        font-size: x-large;
+    }
+
+    .aboutP {
+        font-size: x-large;
+    }
+
+    .bgimg-1,
+    .bgimg-2,
+    .bgimg-3,
+    .bgimg-4 {
+        background-attachment: scroll;
+        min-height: 700px;
+    }
+
+    h3 {
+        font-size: large;
+    }
+}
+
+/* Regole per schermi molto grandi */
+@media only screen and (min-device-width: 2200px) {
+    h2 {
+        font-size: xx-large;
+    }
+
+    #bannerCatchPhrase {
+        font-size: x-large;
+    }
+
+    .counterP {
+        font-size: xx-large;
+    }
+
+    .counter {
+        font-size: xxx-large;
+    }
+
+    .padding-top {
+        padding-top: 45%;
+    }
+
+    /* .aboutP {
+        font-size: x-large;
+    } */
+
+    h3 {
+        font-size: xx-large;
+    }
+
+    #sendingConfirmation {
+        font-size: x-large;
+    }
+
+    .bgimg-1,
+    .bgimg-2,
+    .bgimg-3,
+    .bgimg-4 {
+        background-attachment: scroll;
+        min-height: 850px;
+    }
+
+    
+}
+
+
